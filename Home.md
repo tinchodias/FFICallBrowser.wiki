@@ -15,7 +15,7 @@ Metacello new
 
 ## Example 1
 
-Evaluate `AeFFICallAnalysisPresenter openOnAllCalls` and you will see this browser:
+Evaluate `FFICallAnalysisPresenter openOnAllCalls` and you will see this browser:
 
 <img width="598" alt="Screenshot 2023-12-14 at 17 57 59" src="https://github.com/tinchodias/FFICallBrowser/assets/3044265/bf8c0d16-61ea-43da-84ea-e1cdfff3c7e7">
 
@@ -24,7 +24,7 @@ Evaluate `AeFFICallAnalysisPresenter openOnAllCalls` and you will see this brows
 Inspect:
 
 ```Smalltalk
-AeFFICallAnalyzer new
+FFICallAnalyzer new
 	methodSelectionBlock: [ :aFFICall |
 		(aFFICall functionName beginsWith: 'cairo_') and: [
 		aFFICall method package name beginsWith: 'Athens'] ];
