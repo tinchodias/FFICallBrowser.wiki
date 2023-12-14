@@ -15,13 +15,13 @@ Metacello new
 
 ## Example 1
 
-Evaluate `FFICallAnalysisPresenter openOnAllCalls` and you will see this browser:
+Evaluate `FFICallAnalysisPresenter openOnAllCalls` and you will see the following browser. The usual cmd+n and cmd+b shortcuts are available on the selected item.
 
 <img width="598" alt="Screenshot 2023-12-14 at 17 57 59" src="https://github.com/tinchodias/FFICallBrowser/assets/3044265/bf8c0d16-61ea-43da-84ea-e1cdfff3c7e7">
 
 ## Example 2
 
-Inspect:
+Inspect the following script to open an inspector with all functions that begin with `cairo_` and belong to a package that begins with `Athens`:
 
 ```Smalltalk
 FFICallAnalyzer new
@@ -31,8 +31,6 @@ FFICallAnalyzer new
 	run;
 	newAnalysis.
 ```
-
-To see:
 
 <img width="712" alt="Screenshot 2023-01-05 at 22 34 44" src="https://user-images.githubusercontent.com/3044265/210911750-607bc412-0d58-4eb1-9566-e57e34b4bac9.png">
 
